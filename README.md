@@ -2,6 +2,9 @@
 [![.NET 10](https://img.shields.io/badge/.NET-10.0-blueviolet.svg)](https://dotnet.microsoft.com/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+## Toarnbeike.Results is retiring
+With the introduction of .net11 I switched to union type Results, and the Results are part of the [Functional](https://github.com/Toarnbeike/Toarnbeike.Functional) package.
+
 # Toarnbeike.Results
 
 This package provides a **lightweight, functional-style result abstraction** for explicit error handling in .NET.
